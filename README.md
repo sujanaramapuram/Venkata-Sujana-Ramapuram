@@ -21,8 +21,6 @@ I am looking forward to gaining practical experience through projects and intern
 
 ### Programming Languages
 - Python
-- Java
-
 ### Web Technologies
 - HTML
 - CSS
@@ -37,8 +35,6 @@ I am looking forward to gaining practical experience through projects and intern
 ## 📚 Currently Learning
 
 - Python Programming
-- Java Programming
-- Data Structures and Algorithms
 - HTML & CSS
 - Git & GitHub
 - Web Development
